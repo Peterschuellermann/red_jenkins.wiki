@@ -1,1 +1,9 @@
-Welcome to the RedJenkins wiki!
+# Rollenverteilung:
+
+**Auftraggeber:** Rene
+**Projektleiter:** Peter
+**Stellvertretener Projektleiter:** Jaqueline
+**Usability:** Alex
+**Server:** Nils
+**Dokumentation:** Julia
+
