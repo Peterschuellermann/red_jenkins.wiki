@@ -4,5 +4,8 @@ https://gorails.com/setup/ubuntu/14.10
 
 Wenn man sich an dieses Tutorial hält, dann bekommt man eine "aktuelle" Version von Ruby und bei der Installation werden auch Pfad-Variablen gesetzt, um ruby, rails und co im Terminal zu haben.
 
-
+Welcome index richtig anzeigen lassen:
 http://stackoverflow.com/questions/28421547/rails-execjsprogramerror-in-pageshome
+In "app/views/layouts/application.html.erb" in Zeile 5 und 6 jeweils "application" durch "default" ersetzen:
+  <%= stylesheet_link_tag    '**default**', media: 'all', 'data-turbolinks-track' => true %>
+  <%= javascript_include_tag '**default**', 'data-turbolinks-track' => true %>
