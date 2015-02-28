@@ -1,11 +1,11 @@
-Rails auf Ubuntu 14.10 installieren:
+# Rails auf Ubuntu 14.10 installieren:
 
 https://gorails.com/setup/ubuntu/14.10
 
 Wenn man sich an dieses Tutorial hält, dann bekommt man eine "aktuelle" Version von Ruby und bei der Installation werden auch Pfad-Variablen gesetzt, um ruby, rails und co im Terminal zu haben.
 
 
-Welcome index richtig anzeigen lassen:
+# Welcome index richtig anzeigen lassen:
 
 http://stackoverflow.com/questions/28421547/rails-execjsprogramerror-in-pageshome
 
