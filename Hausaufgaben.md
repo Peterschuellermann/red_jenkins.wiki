@@ -3,11 +3,13 @@ ja hier dürfen Lösungsansätze stehen.
 
 ## Zum 9.3. 
 ### AWS Account einrichten und ein eigenes Redmine aufsetzen
-das von Bitnami funtkioniert ausreichend gut
+Das von Bitnami funtkioniert ausreichend gut
 
-### Ordnerstruktur von Redmine verstehen
+### Die Ordnerstruktur von Redmine verstehen
+Ihr müsst wissen was wo liegt, wo Remine istalliert ist, wo Plugins liegen müssen und am Besten noch, wo wir als Plugin Schreibrechte haben.
+Wie man Redmine neu startet sollte auch geläufig sein.
 
-### ein eigenes Plugin erstellen
+### Ein erstes, eigenes Plugin erstellen
 Polls plugin aus dem Pluging Tutorial von Redmine
 
 Bei Problemen entweder hier Fragen (Issue aufmachen und alle zuweisen) oder E-mail an Peter.
