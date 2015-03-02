@@ -1,6 +1,8 @@
 # Hausaufgaben
 ja hier dürfen Lösungsansätze stehen.
 
+Bei Problemen entweder hier Fragen (Issue aufmachen und alle zuweisen) oder E-mail an Peter.
+
 ## Zum 9.3. 
 ### AWS Account einrichten und ein eigenes Redmine aufsetzen
 Das von Bitnami funtkioniert ausreichend gut
@@ -12,4 +14,3 @@ Wie man Redmine neu startet sollte auch geläufig sein.
 ### Ein erstes, eigenes Plugin erstellen
 Polls plugin aus dem Pluging Tutorial von Redmine
 
-Bei Problemen entweder hier Fragen (Issue aufmachen und alle zuweisen) oder E-mail an Peter.
