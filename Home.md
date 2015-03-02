@@ -1,6 +1,6 @@
 ## Rollenverteilung:
 
-**Auftraggeber:** Rene
+**Auftraggeber:** René
 
 **Projektleiter:** Peter
 
