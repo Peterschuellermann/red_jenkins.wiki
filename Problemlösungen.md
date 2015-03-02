@@ -13,3 +13,7 @@ In "app/views/layouts/application.html.erb" in Zeile 5 und 6 jeweils "applicatio
 
   <%= stylesheet_link_tag    '**default**', media: 'all', 'data-turbolinks-track' => true %>
   <%= javascript_include_tag '**default**', 'data-turbolinks-track' => true %>
+
+### ruby erlaubt keine installation von Gems, da der Verbindung nicht vertraut wird:
+
+https://gist.github.com/luislavena/f064211759ee0f806c88
