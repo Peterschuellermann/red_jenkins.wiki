@@ -17,3 +17,9 @@ In "app/views/layouts/application.html.erb" in Zeile 5 und 6 jeweils "applicatio
 ### ruby erlaubt keine installation von Gems, da der Verbindung nicht vertraut wird:
 
 https://gist.github.com/luislavena/f064211759ee0f806c88
+
+### Resolving TZInfo::DataSourceNotFound Errors on Windows
+
+https://github.com/tzinfo/tzinfo/wiki/Resolving-TZInfo::DataSourceNotFound-Errors
+
+http://stackoverflow.com/questions/23022258/tzinfodatasourcenotfound-error-starting-rails-v4-1-0-server-on-windows
