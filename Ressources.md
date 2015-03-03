@@ -8,4 +8,4 @@ In ruby geschriebener Jenkins-API-Wrapper. Erlaubt uns eine einfache authentifik
 https://rubygems.org/gems/jenkins_api_client
 
 ## HowTo rspec
-https://github.com/rspec/rspec-rails
+https://github.com/rspec/rspec-rails#request-specs
