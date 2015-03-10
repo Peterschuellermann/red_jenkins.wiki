@@ -3,6 +3,10 @@ ja hier dürfen Lösungsansätze stehen.
 
 Bei Problemen entweder hier Fragen (Issue aufmachen und alle zuweisen) oder E-mail an Peter.
 
+## zum 11.03.
+
+https://www.youtube.com/watch?v=cMcEgOPza8A
+
 ## Zum 9.3. 
 ### AWS Account einrichten und ein eigenes Redmine aufsetzen
 Das von Bitnami funtkioniert ausreichend gut
