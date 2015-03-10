@@ -2,7 +2,7 @@
 
 - Controller/Hooks
 
-(- rspec )
+- rspec (wenn Controller fertig)
 
 ## Gruppe 2:
 
