@@ -23,3 +23,7 @@ https://gist.github.com/luislavena/f064211759ee0f806c88
 https://github.com/tzinfo/tzinfo/wiki/Resolving-TZInfo::DataSourceNotFound-Errors
 
 http://stackoverflow.com/questions/23022258/tzinfodatasourcenotfound-error-starting-rails-v4-1-0-server-on-windows
+
+
+### Tastaturbelegung auf einem server ins Deutsche ändern
+sudo dpkg-reconfigure keyboard-configuration
