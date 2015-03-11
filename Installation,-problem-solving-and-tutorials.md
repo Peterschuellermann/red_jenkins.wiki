@@ -61,3 +61,6 @@ Gute, kleinschrittige Einleitung zu RSpec
 
 http://kerryb.github.io/iprug-rspec-presentation/#1
 
+### HowTo rspec
+
+https://github.com/rspec/rspec-rails#request-specs
