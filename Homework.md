@@ -1,4 +1,3 @@
-# Hausaufgaben
 ja hier dürfen Lösungsansätze stehen.
 
 Bei Problemen entweder hier Fragen (Issue aufmachen und alle zuweisen) oder E-mail an Peter.
