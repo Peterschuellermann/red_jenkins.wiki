@@ -1,6 +1,10 @@
 ja hier dürfen Lösungsansätze stehen.
 
 Bei Problemen entweder hier Fragen (Issue aufmachen und alle zuweisen) oder E-mail an Peter.
+## zum 13.03.
+
+Bitte hier auflisten welche Spiele ihr mitbringen könntet!
+-Jacqueline: Carcasonne, Alhambra, Wizard, Monopoly, Palastgeflüster
 
 ## zum 11.03.
 
