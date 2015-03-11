@@ -1,7 +1,7 @@
 ## 1. Installation manuals and Downloads
 
 
-### RedJenkins
+### Install RedJenkins
 
 **Step 1:**
 
@@ -27,7 +27,7 @@ Profit
 
 (...)
 
-###jenkins_api_client
+### Download jenkins_api_client
 
 _Version: 1.3.0_
 
@@ -35,7 +35,7 @@ Jenkins-API-Wrapper written in Ruby. Allows a simple authentication/communicatio
 
 https://rubygems.org/gems/jenkins_api_client
 
-### Bitnami Redmine Stack
+### Download Bitnami Redmine Stack
 
 https://bitnami.com/stack/redmine/installer#linux
 
