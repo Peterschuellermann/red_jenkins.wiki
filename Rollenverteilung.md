@@ -4,7 +4,7 @@
 
 **Projektleiter:** Peter
 
-**Stellvertretender Projektleiter:** Jaqueline
+**Stellvertretender Projektleiter:** Jacqueline
 
 **Usability:** Alex
 
