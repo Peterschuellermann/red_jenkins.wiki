@@ -1,4 +1,4 @@
-# 1. Installation manuals and Downloads
+## 1. Installation manuals and Downloads
 
 
 ### RedJenkins
@@ -41,7 +41,7 @@ https://bitnami.com/stack/redmine/installer#linux
 
 
 
-# 2. Problem solving
+## 2. Problem solving
 
 
 **### Install Rails on Ubuntu 14.10:**
@@ -84,7 +84,7 @@ sudo dpkg-reconfigure keyboard-configuration
 
 
 
-# 3. Tutorials
+## 3. Tutorials
 
 
 ### RSpec:
