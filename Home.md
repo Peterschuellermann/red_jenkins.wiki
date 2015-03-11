@@ -1,3 +1,3 @@
 ### In this Wiki you find all Information about RedJenkins
 
-<a href="www.sprint.ly">Sprintly</a> 
+<a href="http://www.sprint.ly">Sprintly</a> 
