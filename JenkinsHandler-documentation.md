@@ -3,9 +3,15 @@ We created a proof of concept using 'jenkins_api_client' to interact with jenkin
 
 # Testcase-models
 Based on the proof of concept we worked out to construct the model 'Testcase' using the following attributes:
+
 name:string
+
 time_last_run:DateTime
+
 description:text
+
 status:string (the status of the test, e.g. "FAILED", "PASSED")
+
 path:string
+
 test_type:string (the type of the test, e.g. "AUTOMATIC", "MANUALLY")
