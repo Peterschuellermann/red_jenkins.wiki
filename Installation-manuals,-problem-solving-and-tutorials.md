@@ -44,14 +44,14 @@ https://bitnami.com/stack/redmine/installer#linux
 ## 2. Problem solving
 
 
-**- Install Rails on Ubuntu 14.10:**
+**2.1 Install Rails on Ubuntu 14.10:**
 
 https://gorails.com/setup/ubuntu/14.10
 
 Use this tutorial to get the current Ruby-version. During the installation path-variables are set so that ruby, rails, etc. can be used in the terminal.
 
 
-**- Display the welcome index correctly** (regarding the <a href="http://guides.rubyonrails.org/getting_started.html">Ruby on Rails Guide</a>):
+**2.2 Display the welcome index correctly** (regarding the <a href="http://guides.rubyonrails.org/getting_started.html">Ruby on Rails Guide</a>):
 
 In "app/views/layouts/application.html.erb" line 5 and 6: substitute "application" by "default"
 
@@ -62,12 +62,12 @@ In "app/views/layouts/application.html.erb" line 5 and 6: substitute "applicatio
 _Source: http://stackoverflow.com/questions/28421547/rails-execjsprogramerror-in-pageshome_
 
 
-**- Ruby doesn't allow installation of gems because the link is not trusted**
+**2.3 Ruby doesn't allow installation of gems because the link is not trusted**
 
 https://gist.github.com/luislavena/f064211759ee0f806c88
 
 
-**- Resolving TZInfo::DataSourceNotFound Errors on Windows**
+**2.4 Resolving TZInfo::DataSourceNotFound Errors on Windows**
 
 _**Wiki:**_
 
@@ -78,7 +78,7 @@ _**Forum:**_
 http://stackoverflow.com/questions/23022258/tzinfodatasourcenotfound-error-starting-rails-v4-1-0-server-on-windows
 
 
-**- Change keyboard layout to german on Ubuntu**
+**2.5 Change keyboard layout to german on Ubuntu**
 
 sudo dpkg-reconfigure keyboard-configuration
 
