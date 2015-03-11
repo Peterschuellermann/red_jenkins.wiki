@@ -44,14 +44,14 @@ https://bitnami.com/stack/redmine/installer#linux
 ## 2. Problem solving
 
 
-**### Install Rails on Ubuntu 14.10:**
+### Install Rails on Ubuntu 14.10:
 
 https://gorails.com/setup/ubuntu/14.10
 
 Wenn man sich an dieses Tutorial hält, dann bekommt man eine "aktuelle" Version von Ruby und bei der Installation werden auch Pfad-Variablen gesetzt, um ruby, rails und co im Terminal zu haben.
 
 
-**### Display the welcome index correctly** (regarding the <a href="http://guides.rubyonrails.org/getting_started.html">Ruby on Rails Guide</a>):
+### Display the welcome index correctly (regarding the <a href="http://guides.rubyonrails.org/getting_started.html">Ruby on Rails Guide</a>):
 
 In "app/views/layouts/application.html.erb" line 5 and 6: substitute "application" by "default"
 
@@ -62,12 +62,12 @@ In "app/views/layouts/application.html.erb" line 5 and 6: substitute "applicatio
 _Source: http://stackoverflow.com/questions/28421547/rails-execjsprogramerror-in-pageshome_
 
 
-**### Ruby doesn't allow installation of gems because the link is not trusted**
+### Ruby doesn't allow installation of gems because the link is not trusted
 
 https://gist.github.com/luislavena/f064211759ee0f806c88
 
 
-**### Resolving TZInfo::DataSourceNotFound Errors on Windows**
+### Resolving TZInfo::DataSourceNotFound Errors on Windows
 
 **Wiki:**
 
