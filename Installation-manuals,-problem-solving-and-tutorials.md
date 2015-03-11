@@ -48,7 +48,7 @@ https://bitnami.com/stack/redmine/installer#linux
 
 https://gorails.com/setup/ubuntu/14.10
 
-Wenn man sich an dieses Tutorial hält, dann bekommt man eine "aktuelle" Version von Ruby und bei der Installation werden auch Pfad-Variablen gesetzt, um ruby, rails und co im Terminal zu haben.
+Use this tutorial to get the current Ruby-version. During the installation path-variables are set so that ruby, rails, etc. can be used in the terminal.
 
 
 ### Display the welcome index correctly (regarding the <a href="http://guides.rubyonrails.org/getting_started.html">Ruby on Rails Guide</a>):
