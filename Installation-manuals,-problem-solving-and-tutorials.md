@@ -15,7 +15,7 @@ git clone https://github.com/Pepperrs/red_jenkins.git
 
 bundle install 
 
-(unter Umständen vorhandene Installationen durchführen. solange brute force bis das kompiliert)
+(in some circumstances execute installations until it compiles)
 
 Step 4: in plugins/red_jenkins
 
