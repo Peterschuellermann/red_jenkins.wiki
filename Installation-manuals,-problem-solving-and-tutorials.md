@@ -82,6 +82,10 @@ http://stackoverflow.com/questions/23022258/tzinfodatasourcenotfound-error-start
 
 sudo dpkg-reconfigure keyboard-configuration
 
+**2.6 Ruby Installer Troubleshooting**
+
+https://github.com/oneclick/rubyinstaller/wiki/Troubleshooting
+
 
 
 ## 3. Tutorials
