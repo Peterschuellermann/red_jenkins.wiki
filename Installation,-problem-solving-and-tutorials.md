@@ -1,4 +1,4 @@
-# Installation manuals and Downloads
+# 1. Installation manuals and Downloads
 
 
 ### RedJenkins
@@ -35,9 +35,13 @@ Jenkins-API-Wrapper written in Ruby. Allows a simple authentication/communicatio
 
 https://rubygems.org/gems/jenkins_api_client
 
+### Bitnami Redmine Stack
+
+https://bitnami.com/stack/redmine/installer#linux
 
 
-# Problem solving
+
+# 2. Problem solving
 
 
 **### Install Rails on Ubuntu 14.10:**
@@ -58,12 +62,12 @@ In "app/views/layouts/application.html.erb" line 5 and 6: substitute "applicatio
 _Source: http://stackoverflow.com/questions/28421547/rails-execjsprogramerror-in-pageshome_
 
 
-### Ruby doesn't allow installation of gems because the link is not trusted
+**### Ruby doesn't allow installation of gems because the link is not trusted**
 
 https://gist.github.com/luislavena/f064211759ee0f806c88
 
 
-### Resolving TZInfo::DataSourceNotFound Errors on Windows
+**### Resolving TZInfo::DataSourceNotFound Errors on Windows**
 
 **Wiki:**
 
@@ -80,7 +84,7 @@ sudo dpkg-reconfigure keyboard-configuration
 
 
 
-# Tutorials
+# 3. Tutorials
 
 
 ### RSpec:
