@@ -87,6 +87,16 @@ sudo dpkg-reconfigure keyboard-configuration
 ## 3. Tutorials
 
 
+### Getting started with Rails:
+
+http://guides.rubyonrails.org/getting_started.html
+
+
+### Plugin Tutorial Redmine:
+
+http://www.redmine.org/projects/redmine/wiki/Plugin_Tutorial
+
+
 ### RSpec:
 
 Step-by-step introduction of RSpec
