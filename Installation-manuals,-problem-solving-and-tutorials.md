@@ -51,7 +51,7 @@ https://gorails.com/setup/ubuntu/14.10
 Use this tutorial to get the current Ruby-version. During the installation path-variables are set so that ruby, rails, etc. can be used in the terminal.
 
 
-**Display the welcome index correctly **(regarding the <a href="http://guides.rubyonrails.org/getting_started.html">Ruby on Rails Guide</a>):
+**Display the welcome index correctly** (regarding the <a href="http://guides.rubyonrails.org/getting_started.html">Ruby on Rails Guide</a>):
 
 In "app/views/layouts/application.html.erb" line 5 and 6: substitute "application" by "default"
 
