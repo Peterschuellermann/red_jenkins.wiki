@@ -1,1 +1,1 @@
-#In diesem Wiki finden Sie alle Informationen zu RedJenkins 
+#In this Wiki you find all Information about RedJenkins 
