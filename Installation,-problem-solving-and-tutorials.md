@@ -1,4 +1,7 @@
-# Installation
+# Installation manuals and Downloads
+
+
+### RedJenkins
 
 **Step 1:**
 
@@ -22,45 +25,72 @@ rake db:migrate
 
 Profit
 
+(...)
+
+###jenkins_api_client
+
+_Version: 1.3.0_
+
+Jenkins-API-Wrapper written in Ruby. Allows a simple authentication/communication with Jenkins and the obtaining of the results of the tests.
+
+https://rubygems.org/gems/jenkins_api_client
+
+
+
 # Problem solving
 
-### Rails auf Ubuntu 14.10 installieren:
+
+**### Install Rails on Ubuntu 14.10:**
 
 https://gorails.com/setup/ubuntu/14.10
 
 Wenn man sich an dieses Tutorial hält, dann bekommt man eine "aktuelle" Version von Ruby und bei der Installation werden auch Pfad-Variablen gesetzt, um ruby, rails und co im Terminal zu haben.
 
-### Welcome index richtig anzeigen lassen:
 
-http://stackoverflow.com/questions/28421547/rails-execjsprogramerror-in-pageshome
+**### Display the welcome index correctly** (regarding the <a href="http://guides.rubyonrails.org/getting_started.html">Ruby on Rails Guide</a>):
 
-In "app/views/layouts/application.html.erb" in Zeile 5 und 6 jeweils "application" durch "default" ersetzen:
+In "app/views/layouts/application.html.erb" line 5 and 6: substitute "application" by "default"
 
   <%= stylesheet_link_tag    '**default**', media: 'all', 'data-turbolinks-track' => true %>
+
   <%= javascript_include_tag '**default**', 'data-turbolinks-track' => true %>
 
-### ruby erlaubt keine installation von Gems, da der Verbindung nicht vertraut wird:
+_Source: http://stackoverflow.com/questions/28421547/rails-execjsprogramerror-in-pageshome_
+
+
+### Ruby doesn't allow installation of gems because the link is not trusted
 
 https://gist.github.com/luislavena/f064211759ee0f806c88
 
+
 ### Resolving TZInfo::DataSourceNotFound Errors on Windows
 
+**Wiki:**
+
 https://github.com/tzinfo/tzinfo/wiki/Resolving-TZInfo::DataSourceNotFound-Errors
+
+**Forum:**
 
 http://stackoverflow.com/questions/23022258/tzinfodatasourcenotfound-error-starting-rails-v4-1-0-server-on-windows
 
 
-### Tastaturbelegung auf einem server ins Deutsche ändern
+### Change keyboard layout to german on Ubuntu
+
 sudo dpkg-reconfigure keyboard-configuration
+
+
 
 # Tutorials
 
+
 ### RSpec:
 
-Gute, kleinschrittige Einleitung zu RSpec
+Step-by-step introduction of RSpec
 
 http://kerryb.github.io/iprug-rspec-presentation/#1
 
-### HowTo rspec
+
+### HowTo rspec:
 
 https://github.com/rspec/rspec-rails#request-specs
+
