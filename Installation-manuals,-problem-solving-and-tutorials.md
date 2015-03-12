@@ -6,38 +6,37 @@ Bitnami offers a server to run redmine. This can be downloaded here:
 
 https://bitnami.com/stack/redmine/installer#linux
 
-Download and install it.
+Download and install it. The GUI provides a button to open http://localhost:8080/, this is where you can find your installation if the servers are running.
 
+### 2. How to install the RedJenkins plugin
 
-### Install RedJenkins
+After installing the bitnami redmine stack, you should find the redmine sources somewhere, for example here (depends on your installation):
 
-**Step 1:**
+`cd /opt/bitnami/redmine/apps/redmine/`
 
-cd /opt/bitnami/redmine/apps/redmine/htdocs/plugins
+Now go into the subdirectory for redmine plugins:
 
-**Step 2:**
+`cd htdocs/plugins`
+
+Donwload the sources of the RedJenkins plugin using GIT:
 
 git clone https://github.com/Pepperrs/red_jenkins.git
 
-**Step 3:** in htdocs
+Go one folder up to `htdocs` using `cd ..` and install the complete bundle: 
 
 `bundle install`
 
-(in some circumstances execute installations until it compiles)
 (probably with the option `--no-deployment`)
 
-Step 4: in plugins/red_jenkins
+**ATTENTION**: Be very careful to use the correct ruby interpreter! The Bitnami version of Redmine is called a stack because it comes with a lot of build in technologies. For example: Bitnami provides a ruby interpreter. This is different from what you usually have in your PATH variable! Either change your path variable to Bitnamis ruby interpreter or use the complete path to run the correct executables. This is important for `ruby`, but much more for `gem` (for installing gems) and `bundle` (for installing the bundles on the web server), which you can all find in `/opt/bitnami/redmine/ruby/bin` (depending on your installation)!
+
+In directory `plugins/red_jenkins` run
 
 `rake db:migrate`
 
-(probably install mysql using: sudo apt-get install mysql-client libmysqlclient-dev
-and run `bundle install` again in htdocs directory)
+Again, bundle install
 
-run `bundle-install --without rmagick`
-
-Profit
-
-(...)
+TODO: Describe how and why to do this exactly!
 
 ### Download jenkins_api_client
 
