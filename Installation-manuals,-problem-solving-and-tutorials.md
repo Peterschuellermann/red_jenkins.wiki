@@ -112,3 +112,7 @@ http://kerryb.github.io/iprug-rspec-presentation/#1
 
 https://github.com/rspec/rspec-rails#request-specs
 
+
+### Guard commands:
+
+https://github.com/guard/guard/wiki/Interacting-with-Guard
