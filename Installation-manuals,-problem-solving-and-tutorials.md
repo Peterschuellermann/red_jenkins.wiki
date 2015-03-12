@@ -21,16 +21,19 @@ git clone https://github.com/Pepperrs/red_jenkins.git
 
 **Step 3:** in htdocs
 
-bundle install
+`bundle install`
 
 (in some circumstances execute installations until it compiles)
-(probably with the option --no-deployment)
+(probably with the option `--no-deployment`)
 
 Step 4: in plugins/red_jenkins
 
-rake db:migrate
+`rake db:migrate`
 
-(probably install mysql using: sudo apt-get install mysql-client libmysqlclient-dev)
+(probably install mysql using: sudo apt-get install mysql-client libmysqlclient-dev
+and run `bundle install` again in htdocs directory)
+
+run `bundle-install --without rmagick`
 
 Profit
 
