@@ -1,5 +1,13 @@
 ## 1. Installation manuals and Downloads
 
+### Download Bitnami Redmine Stack
+
+Bitnami offers a server to run redmine. This can be downloaded here:
+
+https://bitnami.com/stack/redmine/installer#linux
+
+Download and install it.
+
 
 ### Install RedJenkins
 
@@ -34,12 +42,6 @@ _Version: 1.3.0_
 Jenkins-API-Wrapper written in Ruby. Allows a simple authentication/communication with Jenkins and the obtaining of the results of the tests.
 
 https://rubygems.org/gems/jenkins_api_client
-
-### Download Bitnami Redmine Stack
-
-https://bitnami.com/stack/redmine/installer#linux
-
-
 
 ## 2. Problem solving
 
