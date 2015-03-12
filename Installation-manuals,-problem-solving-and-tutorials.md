@@ -30,7 +30,7 @@ Step 4: in plugins/red_jenkins
 
 rake db:migrate
 
-??
+(probably install mysql using: sudo apt-get install mysql-client libmysqlclient-dev)
 
 Profit
 
