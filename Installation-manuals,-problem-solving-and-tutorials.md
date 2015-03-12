@@ -21,9 +21,10 @@ git clone https://github.com/Pepperrs/red_jenkins.git
 
 **Step 3:** in htdocs
 
-bundle install 
+bundle install
 
 (in some circumstances execute installations until it compiles)
+(probably with the option --no-deployment)
 
 Step 4: in plugins/red_jenkins
 
