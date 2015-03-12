@@ -1,0 +1,1 @@
+Implement completed tickets whose tests fail should be highlighted.
