@@ -46,6 +46,48 @@ Jenkins-API-Wrapper written in Ruby. Allows a simple authentication/communicatio
 
 https://rubygems.org/gems/jenkins_api_client
 
+
+### Install Guard
+
+Step 1: Add the following to your Gemfile (of red_jenkins):
+
+`group :development do`
+  `gem 'guard'`
+`end`
+
+(Probably you have to add the gem outside of the development group)
+
+Step 2: Install it by running Bundler:
+
+`bundle`
+
+Step 3: Generate an empty Guardfile in the red_jenkins directory:
+
+`bundle exec guard init`
+
+Step 4: Run Guard through Bundler:
+
+`bundle exec guard`
+
+Because no plugins are added yet, the Error message `ERROR - No plugins found in Guardfile, please add at least one.` could appear. To avoid this, install the rspec plugin for guard:
+
+Step 5: Add the gem to your Gemfile:
+
+` gem 'guard-rspec', require: false`
+
+Step 6: Add guard definition to your Guardfile by running this command:
+
+`guard init rspec`
+
+Step 7: Repeat step 4
+
+
+_Installation manual for guard and guard-rspec can be found here:_
+
+_**Guard:** https://github.com/guard/guard_
+
+_**Guard-rspec:** https://github.com/guard/guard-rspec_
+
 ## 2. Problem solving
 
 
