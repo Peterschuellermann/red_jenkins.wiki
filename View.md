@@ -1,0 +1,1 @@
+A sample of a 'explorer view' can be found in redmine under http://localhost:8080/redmine/settings?tab=issues
