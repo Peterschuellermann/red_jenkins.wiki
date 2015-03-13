@@ -15,3 +15,7 @@ status:string (the status of the test, e.g. "FAILED", "PASSED")
 path:string
 
 test_type:string (the type of the test, e.g. "AUTOMATIC", "MANUALLY")
+
+# Example for Jenkins results
+
+https://github.com/c-pid/Jenkins_Testscript/blob/master/output.json
