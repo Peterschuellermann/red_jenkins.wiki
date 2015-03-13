@@ -34,7 +34,11 @@ In directory `plugins/red_jenkins` run
 
 `rake db:migrate`
 
-Again, bundle install
+If this command does not work, try to set the RAILS_ENV variable:
+
+`export RAILS_ENV="production"`
+
+And run `bundle install` again.
 
 TODO: Describe how and why to do this exactly!
 
