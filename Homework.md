@@ -1,9 +1,9 @@
 ja hier dürfen Lösungsansätze stehen.
 
 Bei Problemen entweder hier Fragen (Issue aufmachen und alle zuweisen) oder E-mail an Peter.
-## 17.03.
+## 17.03. --> JOGGINGHOSENTAG!!!
 
-NICHT VERGESSEN: JOGGINGHOSENTAG!!!
+NICHT VERGESSEN!
 
 ## zum 11.03.
 
