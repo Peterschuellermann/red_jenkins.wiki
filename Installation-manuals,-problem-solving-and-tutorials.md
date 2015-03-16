@@ -58,7 +58,9 @@ https://rubygems.org/gems/jenkins_api_client
 Step 1: Add the following to your Gemfile (of red_jenkins):
 
 `group :development do`
+
   `gem 'guard'`
+
 `end`
 
 (Probably you have to add the gem outside of the development group)
