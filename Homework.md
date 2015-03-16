@@ -1,11 +1,9 @@
 ja hier dürfen Lösungsansätze stehen.
 
 Bei Problemen entweder hier Fragen (Issue aufmachen und alle zuweisen) oder E-mail an Peter.
-## zum 13.03.
+## 17.03.
 
-Bitte hier auflisten welche Spiele ihr mitbringen könntet!
-
--Jacqueline: Carcasonne, Alhambra, Wizard, Monopoly, Palastgeflüster, Villa Paletti, Set, Uno,...
+NICHT VERGESSEN: JOGGINGHOSENTAG!!!
 
 ## zum 11.03.
 
