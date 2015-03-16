@@ -3,7 +3,7 @@ ja hier dürfen Lösungsansätze stehen.
 Bei Problemen entweder hier Fragen (Issue aufmachen und alle zuweisen) oder E-mail an Peter.
 ## 17.03.
 
-<div style="color:red;">NICHT VERGESSEN: JOGGINGHOSENTAG!!!</div>
+NICHT VERGESSEN: JOGGINGHOSENTAG!!!
 
 ## zum 11.03.
 
