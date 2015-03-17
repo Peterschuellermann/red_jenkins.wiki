@@ -8,7 +8,7 @@ https://bitnami.com/stack/redmine/installer#linux
 
 Download and install it. The GUI provides a button to open http://localhost:8080/, this is where you can find your installation if the servers are running.
 
-### 2. How to install the RedJenkins plugin
+### How to install the RedJenkins plugin
 
 After installing the bitnami redmine stack, you should find the redmine sources somewhere, for example here (depends on your installation):
 
@@ -43,6 +43,19 @@ If this command does not work, try to set the RAILS_ENV variable:
 And run `bundle install` again.
 
 TODO: Describe how and why to do this exactly!
+
+### How to migrate RedJenkins
+
+$ cd installdir
+
+$ ./use_redmine
+
+$ cd apps/redmine/htdocs
+
+$ bundle install --without development test postgresql sqlite
+
+$ ruby bin/rake redmine:plugins RAILS_ENV=production
+
 
 ### Download jenkins_api_client
 
