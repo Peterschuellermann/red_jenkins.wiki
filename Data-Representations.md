@@ -1,3 +1,14 @@
+# Issue Progress
+
+You can query the test progress of an issue for example with
+* `http://localhost:8080/redmine/issues/23/progress`
+
+The output looks like this:
+```javascript
+{"PASSED":1,"FAILED":1}
+```
+Meaning that one test has failed and one test has passed.
+
 # Testcases
 
 Testcases are part of a project, they may be imported from Jenkins or they may be created manually.
