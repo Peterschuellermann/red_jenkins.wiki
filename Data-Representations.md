@@ -10,7 +10,8 @@ This is an example of the JSON representation of the tree structure of testcases
 In order to do that, you usually need some tool in order to add the custom HTTP header (for example Firefox' RESTClient).
 
 The output is like this:
-`{"somepackage":
+```javascript
+ {"somepackage":
       {"name": "somepackage",
        "type": "package",
        "status": {"passed": 1, "failed": 1},
@@ -48,4 +49,4 @@ The output is like this:
                                "id": 2,
                                "time_last_run": "2015-03-17T23:00:00.000Z",
                                "description": "asgasg",
-                               "test_type": "AUTOMATIC"}}}}}}}`
+                               "test_type": "AUTOMATIC"}}}}}}}```
