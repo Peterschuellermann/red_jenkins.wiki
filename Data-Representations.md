@@ -39,15 +39,15 @@ The output is like this:
                 "status": { "failed": 1 },
                 "content":
                      {"someothermethod":
-                         {"name": "someothermethod",
-                          "status": "failed",
-                          "type": "method",
-                          "content":
-                              {"path": "somepackage.Otherclass",
-                               "status": "FAILED",
-                               "name": "someothermethod",
-                               "id": 2,
-                               "time_last_run": "2015-03-17T23:00:00.000Z",
-                               "description": "asgasg",
-                               "test_type": "AUTOMATIC"}}}}}}}
+                          {"name": "someothermethod",
+                           "status": "failed",
+                           "type": "method",
+                           "content":
+                               {"path": "somepackage.Otherclass",
+                                "status": "FAILED",
+                                "name": "someothermethod",
+                                "id": 2,
+                                "time_last_run": "2015-03-17T23:00:00.000Z",
+                                "description": "asgasg",
+                                "test_type": "AUTOMATIC"}}}}}}}
 ```
