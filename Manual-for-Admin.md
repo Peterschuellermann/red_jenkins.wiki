@@ -14,7 +14,7 @@ Then you can pull the plugin from github executing this command:
 
 Use bundle to install all required gems:
 
-`bundle`
+`bundle install --no-deployment`
 
 Migrate the database:
 
