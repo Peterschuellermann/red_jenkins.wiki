@@ -3,9 +3,8 @@
 - Rails 4.2.0
 - Redmine 3.0.0
 
-Additionally the gems ... have to be installed.
-
 ### How to install the RedJenkins Plugin
+
 First you have to search the place in your system, where redmine is installed.
 There should be a path `.../redmine/htdocs/plugins`.
 Then you can pull the plugin from github executing this command:
@@ -20,3 +19,8 @@ Migrate the database:
 
 `rake redmine:plugins:migrate RAILS_ENV=production`
 
+At last you have to restart the server to use the plugin.
+
+### Configuration
+
+After restarting the server open your Redmine. Go to the administration menu clicking the word `administration' on the top of the site. 
