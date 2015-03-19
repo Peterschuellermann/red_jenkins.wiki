@@ -19,3 +19,5 @@ It should be possible to differentiate between "failed" and "not yet implemented
 - rspec testcases
 
 - alternative continuous integration server
+
+- button "create and continue" for creating a new testcase
