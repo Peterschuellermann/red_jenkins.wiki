@@ -20,7 +20,7 @@ Now go into the subdirectory for redmine plugins:
 
 `cd htdocs/plugins`
 
-Donwload the sources of the RedJenkins plugin using GIT:
+Download the sources of the RedJenkins plugin using GIT:
 
 git clone https://github.com/Pepperrs/red_jenkins.git
 
