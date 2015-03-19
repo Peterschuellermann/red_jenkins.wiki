@@ -10,6 +10,8 @@ Download and install it. The GUI provides a button to open http://localhost:8080
 
 ### How to install the RedJenkins plugin
 
+NOTE: If using Windows, please use the console which opens when executing the `use_redmine.bat` that can be found in the redmine-folder.
+
 After installing the bitnami redmine stack, you should find the redmine sources somewhere, for example here (depends on your installation):
 
 `cd /opt/bitnami/redmine/apps/redmine/`
