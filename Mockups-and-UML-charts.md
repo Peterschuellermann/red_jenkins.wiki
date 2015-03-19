@@ -1,6 +1,6 @@
 ### Mockups
 
-<img src="http://www.mediafire.com/convkey/20fc/jccnuteh49100il6g.jpg">
+<img src="http://www.mediafire.com/convkey/87f4/aept81h5c11g2ad6g.jpg">
 
 ### Model
 
