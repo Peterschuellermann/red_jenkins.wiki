@@ -3,8 +3,12 @@
 - Rails 4.2.0
 - Redmine 3.0.0
 
-Additional the gems ... have to be installed.
+Additionally the gems ... have to be installed.
 
 ### How to install the RedJenkins Plugin
 First you have to search the place in your system, where redmine is installed.
 There should be a path `.../redmine/htdocs/plugins`.
+Then you can pull the plugin from github:
+
+`git clone https://github.com/Pepperrs/red_jenkins.git`
+
