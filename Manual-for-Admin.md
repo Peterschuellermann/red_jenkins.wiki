@@ -23,4 +23,4 @@ At last you have to restart the server to use the plugin.
 
 ### Configuration
 
-After restarting the server open your Redmine. Go to the administration menu clicking the word `administration' on the top of the site. 
+After restarting the server open your Redmine. Go to the administration menu clicking the word "administration" on the top of the site. Choose "Plugins" and then click on "Configure" next to the Red-Jenkins-Plugin. There you fill in the configuration for Jenkins. When you click on "Apply", the plugin can be used, restarting the server is not needed.
