@@ -2,11 +2,11 @@
 
 In this tab, you have an overview over all testcases - automatic an manual ones. 
 
-** Automatic testcases
+**Automatic testcases**
 
 Automatic testcases are testcases you programmed. When executed, their state is automatically updated in the redmine. 
 
-** Manual testcases
+**Manual testcases**
 
 These are testcases that aren't tested automatically. You have to test them manually, one by one. 
 They can be created in the testcases-tab clicking on "Create a new manual testcase". You have to give them a name, a description, and a path where they are saved. Don't write the description too short and choose a convenient path! 
