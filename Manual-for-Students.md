@@ -11,7 +11,7 @@ Automatic testcases are testcases you programmed. When executed, their state is 
 These are testcases that aren't tested automatically. You have to test them manually, one by one. 
 They can be created in the testcases-tab clicking on "Create a new manual testcase". You have to give them a name, a description, and a path where they are saved. Don't write the description too short and choose a convenient path! 
 
-When you tested a manual testcase, you have to update the state in the redmine. This can be done in the issues-tab when you assigned your testcase to a storycard.
+When you tested a manual testcase, you have to update the state in the redmine. This can be done in the issues-tab when you assigned your testcase to a storycard. If your testcase failed, you can also add an error-report, so that your teampartners know how/why it failed.
 
 ### Tab: New Issue
 
