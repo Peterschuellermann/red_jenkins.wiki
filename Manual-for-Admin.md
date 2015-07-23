@@ -1,7 +1,7 @@
 ### Requirements for the installation
 - Ruby 2.0.0
 - Rails 4.2.0
-- Redmine 3.0.0
+- Redmine 3.0.x(not yet tested with 3.1.x - feel free to do so)
 
 ### How to install the RedJenkins Plugin
 
